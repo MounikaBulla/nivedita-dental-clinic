@@ -1,0 +1,1 @@
+{"expo":{"name":"Nivedita Dental Admin","slug":"nivedita-dental-admin","version":"1.0.0","orientation":"portrait","scheme":"niveditadentaladmin","userInterfaceStyle":"light","plugins":["expo-router","expo-secure-store"],"experiments":{"typedRoutes":true},"android":{"package":"com.nivedita.dentaladmin"},"ios":{"bundleIdentifier":"com.nivedita.dentaladmin"}}}
